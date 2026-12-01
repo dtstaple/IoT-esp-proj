@@ -1,0 +1,12 @@
+# Training deps for ml/train.py -- install on the PC, not the Pi.
+# The Pi's scorer (stage6/scorer.py) only consumes model_autoencoder.onnx +
+# model_meta.json, so versions here don't need to match the Pi.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+onnx
+matplotlib

@@ -13,3 +13,10 @@ models/
 features_contaminated_ignore.csv
 stage6/state.db*
 __pycache__/
+
+# secrets / local env
+.env
+.venv/
+# agent pipeline: scratch runs and resumable checkpoints
+agents/results/scratch_*
+agents/results/*.checkpoint.jsonl*

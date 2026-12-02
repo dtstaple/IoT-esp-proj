@@ -1,0 +1,20 @@
+# Runtime deps for the gateway (stage6), capture/orchestrator, and the agent pipeline.
+# Detector training deps (torch, onnx, ...) live in ml/requirements-train.txt -- PC only.
+
+# --- gateway / detector (stage6) / capture ---
+scapy>=2.5
+onnxruntime>=1.17
+numpy>=1.26
+flask>=3.0
+paho-mqtt>=2.0
+pyserial>=3.5
+
+# --- agent pipeline (agents/) ---
+langgraph>=0.2
+anthropic>=0.40
+pydantic>=2.0
+python-dotenv>=1.0
+tabulate>=0.9
+
+# --- detector re-evaluation (ztgw-ml/) ---
+scikit-learn>=1.4
